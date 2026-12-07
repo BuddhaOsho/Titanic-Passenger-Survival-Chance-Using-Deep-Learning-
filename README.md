@@ -64,19 +64,7 @@ The web app allows users to:
 Live Demo
 🔗 https://buddhaosho.streamlit.app/
 
-📂 Project Structure
-Titanic-Passenger-Survival-Chance-Using-ANN/
-│
-├── app.py
-├── model.h5
-├── scaler.pkl
-├── requirements.txt
-├── Titanic-Dataset.csv
-├── notebooks/
-│   ├── project.ipynb
-│   └── predict.ipynb
-│
-└── README.md
+
 ⚙️ Installation
 Clone the Repository
 git clone https://github.com/BuddhaOsho/Titanic-Passenger-Survival-Chance-Using-Deep-Learning-.git
